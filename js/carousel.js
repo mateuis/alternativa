@@ -1,8 +1,4 @@
-/* ============================================================
-   carousel.js
-   Auto-scrolling testimonial carousel with dot navigation.
-   Pauses on hover.
-   ============================================================ */
+
 
 (function () {
   const track    = document.getElementById('testimonialTrack');

@@ -1,7 +1,4 @@
-/* ============================================================
-   scroll-reveal.js
-   Uses IntersectionObserver to animate .reveal elements into view.
-   ============================================================ */
+
 
 (function () {
   const elements = document.querySelectorAll('.reveal');

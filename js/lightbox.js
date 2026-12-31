@@ -1,8 +1,4 @@
-/* ============================================================
-   lightbox.js
-   Opens a full-screen image viewer with prev/next navigation
-   and keyboard support.
-   ============================================================ */
+
 
 const galleryImages = [
   'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1400&q=90',

@@ -1,7 +1,4 @@
-/* ============================================================
-   particles.js
-   Draws animated neon particles + connection lines on a canvas.
-   ============================================================ */
+
 
 (function () {
   const canvas = document.getElementById('particles');

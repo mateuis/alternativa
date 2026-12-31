@@ -1,8 +1,4 @@
-/* ============================================================
-   contact.js
-   Collects form values and redirects to WhatsApp with a
-   pre-filled message.
-   ============================================================ */
+
 
 const WHATSAPP_NUMBER = '5511999999999'; // Replace with your WhatsApp number in international format
 
